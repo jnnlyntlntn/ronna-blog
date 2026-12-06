@@ -1,6 +1,6 @@
 /* Contact form: validate, then open the visitor's email app */
 (function(){
-  var EMAIL="your-email@example.com"; // TODO: your real email
+  var EMAIL="discansor@gmail.com"; 
   var f=document.getElementById("cf");
   function err(id,msg){document.getElementById(id).textContent=msg; return !msg;}
   f.addEventListener("submit",function(e){

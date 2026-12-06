@@ -5,7 +5,7 @@ SE101 Final Project: a blog about my journey as a Computer Science student, from
 **Live site:** _paste your Vercel URL here_
 
 ## Features
-- 4 year-level posts, 3 OJT posts, and 1 final reflection
+- 4 year-level posts, 3 OJT posts (Melanars Lending Corporation), and 1 final reflection
 - Home, Blog, About, and Contact pages
 - Extra features: night mode, post search and filters, save posts with a heart (kept in the browser), reading progress bar, validated contact form
 - Responsive: sidebar on desktop, bottom tab bar on phones
