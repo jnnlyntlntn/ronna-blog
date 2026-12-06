@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronna's Journey | CS Student Blog</title>
+<meta name="description" content="Ronna Mae Discanso's blog about her Computer Science journey from 1st year to OJT.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="index.html"><span class="brand-mark">R</span><span class="brand-text">Ronna's<br>Journey</span></a>
+  <nav class="menu" aria-label="Main"><a href="index.html" class="on" aria-current="page"><span class="ico" aria-hidden="true">🏠</span><span>Home</span></a><a href="blog.html" class=""><span class="ico" aria-hidden="true">📖</span><span>Blog</span></a><a href="about.html" class=""><span class="ico" aria-hidden="true">🌸</span><span>About</span></a><a href="contact.html" class=""><span class="ico" aria-hidden="true">💌</span><span>Contact</span></a></nav>
+  <button class="night" id="night" type="button" aria-label="Toggle night mode">🌙 Night mode</button>
+</aside>
+<div class="page">
+
+<main>
+<section class="intro">
+  <p class="kicker">BS Computer Science · 1st year to OJT</p>
+  <h1>Hi, I'm Ronna. <span>This is how I got from "Hello, World" to the real world.</span></h1>
+  <p class="lead">Four school years, one OJT, and a lot of lessons. Pull up a chair and read the story.</p>
+  <div class="actions"><a class="btn" href="blog.html">Start reading</a><a class="btn ghost" href="about.html">Who am I?</a></div>
+</section>
+<section class="stats" aria-label="Quick facts">
+  <div><strong>4</strong><span>school years</span></div>
+  <div><strong>8</strong><span>posts</span></div>
+  <div><strong id="hrs" data-done="500" data-total="500">500</strong><span>OJT hours</span></div>
+</section>
+<section class="block">
+  <h2>My path</h2>
+  <ol class="path">
+    <li><b>Year 1</b> The basics</li><li><b>Year 2</b> Data &amp; web</li><li><b>Year 3</b> Teamwork</li><li><b>Year 4</b> Thesis</li><li><b>OJT</b> Real work</li>
+  </ol>
+</section>
+<section class="block">
+  <h2>Start with these</h2>
+  <ul class="rows"><li class="row" data-kind="year" data-id="year-1" data-text="hello, world! my first year my first lines of code, my first errors, and my first small wins.">
+  <span class="badge year">1st Year</span>
+  <div class="row-main"><a href="posts/year-1.html">Hello, World! My First Year</a><p>My first lines of code, my first errors, and my first small wins.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-1">♡</button>
+</li>
+<li class="row" data-kind="year" data-id="year-2" data-text="second year: learning to think in systems data structures, databases, and my first real web pages.">
+  <span class="badge year">2nd Year</span>
+  <div class="row-main"><a href="posts/year-2.html">Second Year: Learning to Think in Systems</a><p>Data structures, databases, and my first real web pages.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-2">♡</button>
+</li>
+<li class="row" data-kind="year" data-id="year-3" data-text="third year: working with a team software engineering, group work, and planning our thesis.">
+  <span class="badge year">3rd Year</span>
+  <div class="row-main"><a href="posts/year-3.html">Third Year: Working With a Team</a><p>Software engineering, group work, and planning our thesis.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-3">♡</button>
+</li>
+<li class="row" data-kind="year" data-id="year-4" data-text="fourth year: thesis season capstone, deadlines, and getting ready for ojt.">
+  <span class="badge year">4th Year</span>
+  <div class="row-main"><a href="posts/year-4.html">Fourth Year: Thesis Season</a><p>Capstone, deadlines, and getting ready for OJT.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-4">♡</button>
+</li></ul>
+  <p><a class="more" href="blog.html">See all posts →</a></p>
+</section>
+</main>
+<footer class="foot">© <span id="yr"></span> Ronna Mae Discanso · SE101 Final Project</footer>
+</div>
+<script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog | Ronna's Journey</title>
+<meta name="description" content="All posts, from 1st year to OJT.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="index.html"><span class="brand-mark">R</span><span class="brand-text">Ronna's<br>Journey</span></a>
+  <nav class="menu" aria-label="Main"><a href="index.html" class=""><span class="ico" aria-hidden="true">🏠</span><span>Home</span></a><a href="blog.html" class="on" aria-current="page"><span class="ico" aria-hidden="true">📖</span><span>Blog</span></a><a href="about.html" class=""><span class="ico" aria-hidden="true">🌸</span><span>About</span></a><a href="contact.html" class=""><span class="ico" aria-hidden="true">💌</span><span>Contact</span></a></nav>
+  <button class="night" id="night" type="button" aria-label="Toggle night mode">🌙 Night mode</button>
+</aside>
+<div class="page">
+
+<main>
+<section class="head"><h1>The Blog</h1><p>Read in order, from year one to the final reflection.</p></section>
+<div class="tools">
+  <label class="sr" for="q">Search posts</label>
+  <input id="q" type="search" placeholder="Search a post…">
+  <div class="tabs" role="group" aria-label="Filter">
+    <button type="button" class="tab on" data-f="all">All</button>
+    <button type="button" class="tab" data-f="year">Years</button>
+    <button type="button" class="tab" data-f="ojt">OJT</button>
+    <button type="button" class="tab" data-f="reflection">Reflection</button>
+    <button type="button" class="tab" data-f="saved">♥ Saved</button>
+  </div>
+</div>
+<ul class="rows" id="rows"><li class="row" data-kind="year" data-id="year-1" data-text="hello, world! my first year my first lines of code, my first errors, and my first small wins.">
+  <span class="badge year">1st Year</span>
+  <div class="row-main"><a href="posts/year-1.html">Hello, World! My First Year</a><p>My first lines of code, my first errors, and my first small wins.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-1">♡</button>
+</li>
+<li class="row" data-kind="year" data-id="year-2" data-text="second year: learning to think in systems data structures, databases, and my first real web pages.">
+  <span class="badge year">2nd Year</span>
+  <div class="row-main"><a href="posts/year-2.html">Second Year: Learning to Think in Systems</a><p>Data structures, databases, and my first real web pages.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-2">♡</button>
+</li>
+<li class="row" data-kind="year" data-id="year-3" data-text="third year: working with a team software engineering, group work, and planning our thesis.">
+  <span class="badge year">3rd Year</span>
+  <div class="row-main"><a href="posts/year-3.html">Third Year: Working With a Team</a><p>Software engineering, group work, and planning our thesis.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-3">♡</button>
+</li>
+<li class="row" data-kind="year" data-id="year-4" data-text="fourth year: thesis season capstone, deadlines, and getting ready for ojt.">
+  <span class="badge year">4th Year</span>
+  <div class="row-main"><a href="posts/year-4.html">Fourth Year: Thesis Season</a><p>Capstone, deadlines, and getting ready for OJT.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="year-4">♡</button>
+</li>
+<li class="row" data-kind="ojt" data-id="ojt-1" data-text="ojt post 1: day one at work orientation, first impressions, and the long road to 500 hours.">
+  <span class="badge ojt">OJT</span>
+  <div class="row-main"><a href="posts/ojt-1.html">OJT Post 1: Day One at Work</a><p>Orientation, first impressions, and the long road to 500 hours.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="ojt-1">♡</button>
+</li>
+<li class="row" data-kind="ojt" data-id="ojt-2" data-text="ojt post 2: real tasks, real users working on a real system and learning from mistakes.">
+  <span class="badge ojt">OJT</span>
+  <div class="row-main"><a href="posts/ojt-2.html">OJT Post 2: Real Tasks, Real Users</a><p>Working on a real system and learning from mistakes.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="ojt-2">♡</button>
+</li>
+<li class="row" data-kind="ojt" data-id="ojt-3" data-text="ojt post 3: feedback, docs, and finishing strong feedback from my supervisor and the final stretch of hours.">
+  <span class="badge ojt">OJT</span>
+  <div class="row-main"><a href="posts/ojt-3.html">OJT Post 3: Feedback, Docs, and Finishing Strong</a><p>Feedback from my supervisor and the final stretch of hours.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="ojt-3">♡</button>
+</li>
+<li class="row" data-kind="reflection" data-id="reflection" data-text="final reflection: how far i&#x27;ve come looking back at four years and my ojt.">
+  <span class="badge reflection">Reflection</span>
+  <div class="row-main"><a href="posts/reflection.html">Final Reflection: How Far I've Come</a><p>Looking back at four years and my OJT.</p></div>
+  <button class="heart" type="button" aria-label="Save post" aria-pressed="false" data-id="reflection">♡</button>
+</li></ul>
+<p class="none" id="none" hidden>No posts found.</p>
+</main>
+<footer class="foot">© <span id="yr"></span> Ronna Mae Discanso · SE101 Final Project</footer>
+</div>
+<script src="js/app.js"></script>
+<script src="js/blog.js"></script>
+</body>
+</html>
